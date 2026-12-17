@@ -64,7 +64,19 @@ export const de = {
  "nav2": "Aktuell",
  "cta2": "Kontakt",
  "sc": "Umfang",
- "rl": "Rolle"
+ "rl": "Rolle",
+ "st1": "Aufgabe",
+ "st2": "Lösung",
+ "st3": "Ergebnis",
+ "g1": "Geldanlage für Einsteiger verständlich machen – ohne Fachjargon und mit wenigen Schritten bis zur ersten Einzahlung.",
+ "g2": "Ein Einzahlungs-Flow in fünf klaren Schritten und ein Designsystem für App und Website, in Hell- und Dunkelmodus.",
+ "g3": "Ein durchgängiges Erlebnis von der Website bis zur App. Neue Features entstehen schneller aus fertigen Komponenten.",
+ "a1": "Zwei Zielgruppen mit einer Plattform bedienen: Finanzberater, die Portfolios erstellen, und Kunden, die sie freigeben.",
+ "a2": "Ein gemeinsames Designsystem für beide Apps. Im Berater-Portal führt ein Schritt-für-Schritt-Flow von der Eignungsprüfung bis zum Vorschlag.",
+ "a3": "Marke, Website und zwei Produkte aus einer Hand – mit einer einheitlichen visuellen Sprache.",
+ "t1": "Neben der bekannten Endkunden-Marke Ginmon einen eigenständigen B2B-Auftritt schaffen.",
+ "t2": "Logo, Website, Illustrationen und Motion – sachlich, technisch und vertrauenswürdig.",
+ "t3": "Ein klarer Auftritt für Banken und Partner, die Brokerage und Vermögensverwaltung einbetten möchten."
 };
 
 export const en = {
@@ -132,5 +144,17 @@ export const en = {
  "nav2": "Now",
  "cta2": "Contact",
  "sc": "Scope",
- "rl": "Role"
+ "rl": "Role",
+ "st1": "Challenge",
+ "st2": "Solution",
+ "st3": "Outcome",
+ "g1": "Make investing understandable for beginners – no jargon, and only a few steps to the first deposit.",
+ "g2": "A deposit flow in five clear steps and one design system for app and website, in light and dark mode.",
+ "g3": "One consistent experience from website to app. New features ship faster, built from ready-made components.",
+ "a1": "Serve two audiences with one platform: advisors who build portfolios and clients who approve them.",
+ "a2": "One shared design system for both apps. In the advisor portal, a step-by-step flow leads from the suitability check to the proposal.",
+ "a3": "Brand, website and two products by one designer – with a single visual language.",
+ "t1": "Create a distinct B2B presence next to Ginmon’s well-known consumer brand.",
+ "t2": "Logo, website, illustrations and motion – factual, technical and trustworthy.",
+ "t3": "A clear presence for banks and partners who want to embed brokerage and wealth management."
 };

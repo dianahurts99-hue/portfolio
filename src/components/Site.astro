@@ -14,14 +14,14 @@ const t = lang === "en" ? en : de;
 <title>{t.title}</title>
 <meta name="claude:search" content="Portfolio-Website einer UI/UX- und Brand-Designerin aus Fintech und Wealthtech. Heller, minimalistischer Stil mit riesigem Namen, kleinem Schwarzweiß-Porträt und einer Bühne aus schwebenden Browser- und Smartphone-Mockups mit echten Projekt-Screens. Drei Projekte laufen als animierte Prototypen aus echten App-, Portal- und Website-Screens, dazu ein kompakter Block zum aktuellen Projekt, Erfahrung und Kontakt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style is:global>
-:root{color-scheme:light dark;--bg:light-dark(#f1f1ef,#121212);--paper:light-dark(#ffffff,#1b1b1b);--card:light-dark(#e9e9e6,#1f1f1f);--ink:light-dark(#0d0d0d,#f1f1ef);--mute:light-dark(#5c5c5c,#a3a3a3);--line:light-dark(#dcdcd8,#2c2c2c);--mint:#d9f7d6;--dk:#1f1f1f;--h:"Poppins",system-ui,sans-serif;--c:"Oswald","Arial Narrow",sans-serif}
+:root{color-scheme:light dark;--bg:light-dark(#f1f1ef,#121212);--paper:light-dark(#ffffff,#1b1b1b);--card:light-dark(#e9e9e6,#1f1f1f);--ink:light-dark(#0d0d0d,#f1f1ef);--mute:light-dark(#5c5c5c,#a3a3a3);--line:light-dark(#dcdcd8,#2c2c2c);--mint:#d9f7d6;--dk:#1f1f1f;--h:"Inter",system-ui,sans-serif;--c:"Inter",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--h);font-weight:500;line-height:1.05;letter-spacing:-.045em;margin:0}
+h1,h2,h3{font-family:var(--h);font-weight:600;line-height:1.05;letter-spacing:-.05em;margin:0}
 h2{font-size:clamp(36px,6vw,64px)}
 h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.035em}
 p{margin:0}
@@ -89,6 +89,12 @@ h1{font-size:clamp(46px,10.4vw,150px);letter-spacing:-.06em;line-height:.95;marg
 .role{margin:auto 0 0;padding-top:28px;display:grid;gap:10px;font-size:14px}
 .role div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding-top:10px;border-top:1px solid var(--line)}
 .role dt{color:var(--mute)}.role dd{margin:0}
+.story{margin:24px 0 0;display:grid;gap:14px;max-width:48ch}
+.story div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px}
+.story dt{font:500 12px/1.9 var(--h);text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.story dt::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#bdeeb6;vertical-align:1px}
+.story dd{margin:0;font-size:15px;line-height:1.5}
+@media(max-width:560px){.story div{grid-template-columns:minmax(0,1fr);gap:2px}}
 .case .pic{position:relative;min-height:clamp(460px,44vw,560px);background:var(--card);overflow:hidden}
 @media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}.case .pic{order:-1}}
 
@@ -119,13 +125,13 @@ h1{font-size:clamp(46px,10.4vw,150px);letter-spacing:-.06em;line-height:.95;marg
 .now{background:var(--dk);color:#f1f1ef;color-scheme:dark;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:calc(100% / 12) 96px}
 .now .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
 .now .lab{font:400 13px "Inter";color:#9a9a9a}
-.now h2{font:500 clamp(32px,4.4vw,56px)/1.02 var(--c);text-transform:uppercase;letter-spacing:-.01em;margin-top:12px}
+.now h2{font:600 clamp(30px,3.8vw,48px)/1.08 var(--c);letter-spacing:-.035em;margin-top:12px}
 .now .txt p{color:#c9c9c9;margin-top:18px;max-width:52ch}
 .count{display:flex;align-items:baseline;gap:14px;margin-top:26px}
-.count strong{font:500 clamp(72px,9vw,120px)/.85 var(--c);color:var(--mint)}
-.count span{font:400 17px var(--c);text-transform:uppercase;color:#c9c9c9}
+.count strong{letter-spacing:-.04em;font:600 clamp(72px,9vw,120px)/.85 var(--c);color:var(--mint)}
+.count span{font:400 17px var(--c);color:#c9c9c9}
 .flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.flow span{padding:8px 14px;border:1px solid #3a3a3a;font:500 14px var(--c);text-transform:uppercase;transition:.4s}
+.flow span{padding:8px 14px;border:1px solid #3a3a3a;font:500 14px var(--c);transition:.4s}
 .flow span.on{background:var(--mint);color:#111;border-color:var(--mint)}
 .now .browser{position:relative;width:100%;box-shadow:0 40px 80px -30px #000}
 .now .bscr{aspect-ratio:885/700}
@@ -263,6 +269,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
           <span class="k">01 · Ginmon</span>
           <h3><Fragment set:html={t.c1h} /></h3>
           <p class="lead"><Fragment set:html={t.c1p} /></p>
+          <dl class="story"><div><dt>{t.st1}</dt><dd>{t.g1}</dd></div><div><dt>{t.st2}</dt><dd>{t.g2}</dd></div><div><dt>{t.st3}</dt><dd>{t.g3}</dd></div></dl>
           <dl class="role">
             <div><dt><Fragment set:html={t.rl} /></dt><dd><Fragment set:html={t.sole} /></dd></div>
             <div><dt><Fragment set:html={t.sc} /></dt><dd><Fragment set:html={t.s1} /></dd></div>
@@ -282,6 +289,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
           <span class="k">02 · apeiron Wealth</span>
           <h3><Fragment set:html={t.c2h} /></h3>
           <p class="lead"><Fragment set:html={t.c2p} /></p>
+          <dl class="story"><div><dt>{t.st1}</dt><dd>{t.a1}</dd></div><div><dt>{t.st2}</dt><dd>{t.a2}</dd></div><div><dt>{t.st3}</dt><dd>{t.a3}</dd></div></dl>
           <dl class="role">
             <div><dt><Fragment set:html={t.rl} /></dt><dd><Fragment set:html={t.sole} /></dd></div>
             <div><dt><Fragment set:html={t.sc} /></dt><dd><Fragment set:html={t.s2} /></dd></div>
@@ -300,6 +308,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
           <span class="k">03 · Ginmon Technology</span>
           <h3><Fragment set:html={t.c3h} /></h3>
           <p class="lead"><Fragment set:html={t.c3p} /></p>
+          <dl class="story"><div><dt>{t.st1}</dt><dd>{t.t1}</dd></div><div><dt>{t.st2}</dt><dd>{t.t2}</dd></div><div><dt>{t.st3}</dt><dd>{t.t3}</dd></div></dl>
           <dl class="role">
             <div><dt><Fragment set:html={t.rl} /></dt><dd><Fragment set:html={t.sole} /></dd></div>
             <div><dt><Fragment set:html={t.sc} /></dt><dd><Fragment set:html={t.s3} /></dd></div>
