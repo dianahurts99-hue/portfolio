@@ -129,9 +129,16 @@ h1{font-size:clamp(46px,10.4vw,150px);letter-spacing:-.06em;line-height:.95;marg
 .now .lab{font:400 13px "Inter";color:#9a9a9a}
 .now h2{font:600 clamp(30px,3.8vw,48px)/1.08 var(--c);letter-spacing:-.035em;margin-top:12px}
 .now .txt p{color:#c9c9c9;margin-top:18px;max-width:52ch}
-.count{display:flex;align-items:baseline;gap:14px;margin-top:26px}
-.count strong{letter-spacing:-.04em;font:600 clamp(72px,9vw,120px)/.85 var(--c);color:var(--mint)}
-.count span{font:400 17px var(--c);color:#c9c9c9}
+.why{margin:26px 0 0;display:grid;gap:14px;max-width:52ch}
+.why div{padding-left:16px;border-left:2px solid var(--mint)}
+.why dt{font-weight:600;color:#f1f1ef}
+.why dd{margin:2px 0 0;color:#a9a9a9;font-size:15px}
+.conf-shot{position:relative;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.conf-shot::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:var(--wm) 0 0/300px 160px repeat}
+.conf{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:13px;line-height:1.5;color:#9a9a9a}
+.conf b{color:#f1f1ef;font-weight:600}
+.conf svg{flex:none;margin-top:2px}
+@media print{.now .browser,.case .pic,.stage{visibility:hidden}}
 .flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .flow span{padding:8px 14px;border:1px solid #3a3a3a;font:500 14px var(--c);transition:.4s}
 .flow span.on{background:var(--mint);color:#111;border-color:var(--mint)}
@@ -331,11 +338,14 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
       <p class="lab"><Fragment set:html={t.lab} /></p>
       <h2><Fragment set:html={t.nowh} /></h2>
       <p><Fragment set:html={t.nowp} /></p>
-      <div class="count"><strong id="days">15</strong><span><Fragment set:html={t.days} /></span></div>
+      <dl class="why"><div><dt>{t.w1t}</dt><dd>{t.w1}</dd></div><div><dt>{t.w2t}</dt><dd>{t.w2}</dd></div><div><dt>{t.w3t}</dt><dd>{t.w3}</dd></div></dl>
       <div class="flow" id="flow"><span><Fragment set:html={t.fl1} /></span><span><Fragment set:html={t.fl2} /></span><span><Fragment set:html={t.fl3} /></span><span><Fragment set:html={t.fl4} /></span></div>
     </div>
+    <div class="shotwrap">
     <div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div>
-      <div class="bscr" id="p4"><div class="trk"><img src="/img/awp_20c.webp" alt={t.a20}><img src="/img/awp_22c.webp" alt={t.a22}><img src="/img/awp_24c.webp" alt={t.a24}><img src="/img/awp_27c.webp" alt={t.a27}></div></div>
+      <div class="bscr conf-shot" id="p4" style={`--wm:url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='300' height='160'><text x='20' y='95' transform='rotate(-18 150 80)' font-family='Inter,Arial' font-size='13' font-weight='600' letter-spacing='1.5' fill='rgba(0,0,0,0.11)'>${t.wm}</text></svg>`)}")`}><div class="trk"><img src="/img/awp_20c.webp" alt={t.a20}><img src="/img/awp_22c.webp" alt={t.a22}><img src="/img/awp_24c.webp" alt={t.a24}><img src="/img/awp_27c.webp" alt={t.a27}></div></div>
+    </div>
+    <p class="conf"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#d9f7d6" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg><span><Fragment set:html={t.conf} /></span></p>
     </div>
   </div>
 </section>
@@ -367,8 +377,8 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
 
 <script is:inline>
 {
-const now=new Date(),launch=new Date(2027,0,1);
-document.getElementById('days').textContent=Math.max(0,Math.ceil((launch-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5));
+/* Vertrauliche Screens: kein Rechtsklick, kein Ziehen */
+document.querySelectorAll('.conf-shot').forEach(el=>{el.addEventListener('contextmenu',e=>e.preventDefault());el.querySelectorAll('img').forEach(i=>i.draggable=false)});
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* Prototyp-Player: Tap-Punkt in % des Screens je Schritt, dann nächster Screen */

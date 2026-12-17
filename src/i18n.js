@@ -25,7 +25,6 @@ export const de = {
  "alt7": "Berater-Portal: Eignung berechnen",
  "alt13c": "Berater-Portal: Prüfen und senden",
  "alt13": "Ginmon App: Einzahlungsübersicht",
- "days": "Tage bis zum<br>Launch 1.1.2027",
  "ava": "Porträt von Diana Riazantseva",
  "j1": "UI/UX &amp; Brand Designerin",
  "title": "Diana Riazantseva portfolio",
@@ -76,7 +75,15 @@ export const de = {
  "a3": "Marke, Website und zwei Produkte aus einer Hand – mit einer einheitlichen visuellen Sprache.",
  "t1": "Neben der bekannten Endkunden-Marke Ginmon einen eigenständigen B2B-Auftritt schaffen.",
  "t2": "Logo, Website, Illustrationen und Motion – sachlich, technisch und vertrauenswürdig.",
- "t3": "Ein klarer Auftritt für Banken und Partner, die Brokerage und Vermögensverwaltung einbetten möchten."
+ "t3": "Ein klarer Auftritt für Banken und Partner, die Brokerage und Vermögensverwaltung einbetten möchten.",
+ "w1t": "Neue Produktkategorie",
+ "w1": "Das Altersvorsorgedepot ist eine neue, staatlich geförderte Form der privaten Vorsorge in Deutschland.",
+ "w2t": "Komplexe Regeln, einfach erklärt",
+ "w2": "Förderlogik, Zulagen und Anlagevorschlag so gestalten, dass Kunden und Berater sie sofort verstehen.",
+ "w3t": "Verantwortung",
+ "w3": "Design-Lead vom ersten Konzept bis zur Übergabe an die Entwicklung.",
+ "conf": "<b>Vertraulich.</b> Laufendes Projekt – gezeigt werden Arbeitsstände mit Testdaten, nicht der finale Stand. Bitte nicht weitergeben.",
+ "wm": "VERTRAULICH · ARBEITSSTAND"
 };
 
 export const en = {
@@ -105,7 +112,6 @@ export const en = {
  "alt7": "Advisor portal: suitability check",
  "alt13c": "Advisor portal: review and send",
  "alt13": "Ginmon app: deposit summary",
- "days": "days until<br>launch 1 Jan 2027",
  "ava": "Portrait of Diana Riazantseva",
  "j1": "UI/UX &amp; Brand Designer",
  "title": "Diana Riazantseva portfolio",
@@ -156,5 +162,13 @@ export const en = {
  "a3": "Brand, website and two products by one designer – with a single visual language.",
  "t1": "Create a distinct B2B presence next to Ginmon’s well-known consumer brand.",
  "t2": "Logo, website, illustrations and motion – factual, technical and trustworthy.",
- "t3": "A clear presence for banks and partners who want to embed brokerage and wealth management."
+ "t3": "A clear presence for banks and partners who want to embed brokerage and wealth management.",
+ "w1t": "A new product category",
+ "w1": "The pension depot is a new, state-subsidised form of private retirement saving in Germany.",
+ "w2t": "Complex rules, made simple",
+ "w2": "Designing subsidy logic, grants and the investment proposal so clients and advisors understand them at once.",
+ "w3t": "Ownership",
+ "w3": "Design lead from the first concept to developer handoff.",
+ "conf": "<b>Confidential.</b> Ongoing project – work-in-progress screens with test data, not the final product. Please do not share.",
+ "wm": "CONFIDENTIAL · WORK IN PROGRESS"
 };
