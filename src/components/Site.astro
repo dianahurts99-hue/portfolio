@@ -101,9 +101,10 @@ h1{font-size:clamp(46px,10.4vw,150px);letter-spacing:-.06em;line-height:.95;marg
 
 /* Geräte */
 .phone{position:absolute;width:min(220px,46%);aspect-ratio:9/19;background:#0d0d0d;border-radius:36px;padding:9px;box-shadow:0 30px 60px -24px rgba(0,0,0,.45)}
-.phone::before{content:"";position:absolute;top:15px;left:50%;translate:-50% 0;width:64px;height:18px;background:#000;border-radius:18px;z-index:3}
-.phone.back{left:10%;top:16%;width:min(180px,38%);rotate:-8deg;opacity:.9}
-.scr{position:relative;height:100%;border-radius:28px;overflow:hidden;background:#fff}
+.phone::before{content:"";position:absolute;top:3.4%;left:50%;translate:-50% 0;width:27%;aspect-ratio:64/18;background:#000;border-radius:99px;z-index:3}
+.phone.back{left:9%;top:50%;translate:0 -48%;width:min(180px,38%);rotate:-8deg;filter:brightness(.92)}
+@media(prefers-color-scheme:dark){.phone{box-shadow:0 0 0 1px rgba(255,255,255,.1),0 30px 60px -24px rgba(0,0,0,.7)}}
+.scr{position:relative;height:100%;border-radius:12.5%/6%;overflow:hidden;background:#fff}
 .trk{display:flex;height:100%;transition:transform .7s cubic-bezier(.7,0,.2,1)}
 .trk>img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .shot{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
@@ -199,7 +200,7 @@ footer .fine{margin-top:72px;display:flex;flex-wrap:wrap;justify-content:space-b
 .ph{right:7%;top:8%;width:min(160px,22%);z-index:2;--r:0deg}
 .ph .phone{width:100%;border-radius:28px;padding:7px}
 .ph .scr{border-radius:22px}
-.ph .phone::before{top:12px;width:44px;height:13px}
+.ph .phone::before{top:3.4%;width:27%;height:auto}
 .ph .lbl{left:50%;top:auto;bottom:-14px;translate:-50% 0}
 .dev:hover .lbl,.dev:focus-visible .lbl{background:var(--mint);color:#111}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.stage{height:420px}}
@@ -278,7 +279,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
         </div>
         <div class="pic">
           <div class="phone back"><div class="scr"><img class="shot" src="/img/gin_19.webp" alt={t.alt19}></div></div>
-          <div class="phone" style="left:56%;translate:-50% 0;top:7%">
+          <div class="phone front" style="left:58%;top:50%;translate:-50% -52%">
             <div class="scr" id="p2"><div class="trk"><img src="/img/gin_1.webp" alt={t.alt1}><img src="/img/gin_3.webp" alt={t.alt3}><img src="/img/gin_5.webp" alt={t.alt5}><img src="/img/gin_13.webp" alt={t.alt13b}><img src="/img/gin_15.webp" alt={t.alt15}></div><div class="tap"></div></div>
             <div class="dots"><i></i><i></i><i></i><i></i><i></i></div>
           </div>
@@ -380,7 +381,7 @@ const player=(id,taps,ms,on)=>{
   if(still)return;
   setInterval(()=>{place(taps[i]);setTimeout(()=>{if(tap){tap.classList.remove('hit');void tap.offsetWidth;tap.classList.add('hit')}setTimeout(()=>show((i+1)%n),350)},900)},ms);
 };
-player('p2',[[37,30],[50,52],[50,32],[50,88],[50,67]],2800);
+player('p2',[[39,31],[50,54],[50,33],[50,92],[50,87]],2800);
 player('p3',[[67,34],[57,32],[79,73]],3200);
 const fl=[...document.querySelectorAll('#flow span')];
 player('p4',[[0,0],[0,0],[0,0],[0,0]],2800,k=>fl.forEach((s,j)=>s.classList.toggle('on',j===k)));
