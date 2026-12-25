@@ -79,100 +79,34 @@ export const de = {
  "w3": "Design-Lead vom ersten Konzept bis zur Übergabe an die Entwicklung.",
  "conf": "<b>Vertraulich.</b> Laufendes Projekt – gezeigt werden Arbeitsstände mit Testdaten, nicht der finale Stand. Bitte nicht weitergeben.",
  "wm": "VERTRAULICH · ARBEITSSTAND",
- "xpWork": "Berufserfahrung",
- "xpEdu": "Ausbildung",
- "xpSkills": "Kompetenzen",
- "xpTools": "Tools",
- "xpLang": "Sprachen",
- "jobs": [
-  {
-   "n": "Ginmon",
-   "r": "UI/UX Designerin · Vollzeit",
-   "y": "Jan 2025 – heute",
-   "tags": [
-    "Alleinige Designerin",
-    "3 Apps · 3 Websites",
-    "2 Designsysteme"
-   ],
-   "b": [
-    "Alleinige Design-Verantwortung für drei Fintech-Produkte – Ginmon B2C, Ginmon Technology und apeiron Wealth, alle live.",
-    "Design-Lead für den Launch des Altersvorsorgedepots: Planung, Spezifikation, Freigaben, Onboarding und Kundenkonto.",
-    "Komplexe, regulierte Prozesse als klare Flows: Onboarding, Risikoprofil, Portfolio-Management, Freistellungsauftrag, Auszahlung und Kontoschließung – gestützt auf PostHog-Analytics.",
-    "Zwei Designsysteme aufgebaut und gepflegt: Komponentenbibliotheken, Design Tokens und responsive Patterns.",
-    "Marke und Webauftritt für Ginmon Technology und apeiron Wealth: Logos, drei Framer-Websites, Illustrationen und Animationen.",
-    "AI-gestützter Workflow: Prototyping, Design und Web-Coding von Figma zu Claude verlagert; Product-Management-Aufgaben übernommen."
-   ]
-  },
-  {
-   "n": "Freelance",
-   "r": "UI/UX Designerin · Teilzeit",
-   "y": "2023 – 2024",
-   "tags": [],
-   "b": [
-    "Landingpages, Websites und Produkt-Interfaces für internationale Kunden – von den Anforderungen bis zur Übergabe an die Entwicklung.",
-    "Parallel als Content Creator: Branding (Logo, Farbkonzept, Identität) sowie Posts, Stories und Reels für Instagram."
-   ]
-  },
-  {
-   "n": "Digital Dealerz",
-   "r": "Web &amp; UX Designerin · Ukraine",
-   "y": "Aug 2021 – Apr 2022",
-   "tags": [],
-   "b": [
-    "Alleinige Designerin in einem schnellen Studio: 4–5 Kundenprojekte pro Monat, von Landingpages bis Onlineshops.",
-    "UX-Research, Prototypen, User Flows und UX-Audits in Figma; Umsetzung gemeinsam mit Entwicklern in WordPress."
-   ]
-  },
-  {
-   "n": "HowSimpl",
-   "r": "UI/UX Designerin · Teilzeit",
-   "y": "Aug 2021 – Apr 2022",
-   "tags": [],
-   "b": [
-    "Onlineshops und Unternehmenswebsites für die Kunden einer Marketingagentur."
-   ]
-  }
- ],
- "edu": [
-  {
-   "n": "KhAI University",
-   "r": "Bachelor in Psychologie",
-   "y": "2017 – 2021"
-  },
-  {
-   "n": "Study Kvo",
-   "r": "Web-Design-Kurs",
-   "y": "2020 – 2021"
-  }
- ],
- "skills": [
-  [
-   "Design",
-   "UX Design · UI Design · Designsysteme · Prototyping · Mobile &amp; Web · Product Design"
-  ],
-  [
-   "UX &amp; Produkt",
-   "User Flows · UX-Research · UX-Audits · Developer Handoff"
-  ],
-  [
-   "Marke &amp; Content",
-   "Branding &amp; Logo · Illustration · Animation · Social Media"
-  ],
-  [
-   "AI &amp; Daten",
-   "AI-gestütztes Design · Vibe Coding · Product Analytics"
-  ],
-  [
-   "Domäne",
-   "Fintech · Vermögensverwaltung · Altersvorsorge · B2B &amp; B2C"
-  ]
- ],
  "fLab": "Kontakt",
  "fSub": "Am schnellsten erreichen Sie mich per E-Mail oder LinkedIn. Ich antworte in der Regel innerhalb von ein bis zwei Werktagen.",
  "fMail": "E-Mail",
  "fLoc": "Standort",
  "fLocV": "Frankfurt am Main · Deutsch &amp; Englisch",
- "fTop": "Nach oben ↑"
+ "fTop": "Nach oben ↑",
+ "jobs": [
+  [
+   "Ginmon",
+   "UI/UX Designerin",
+   "Jan 2025 – heute"
+  ],
+  [
+   "Freelance",
+   "UI/UX Designerin",
+   "2023 – 2024"
+  ],
+  [
+   "Digital Dealerz",
+   "Web &amp; UX Designerin",
+   "2021 – 2022"
+  ],
+  [
+   "KhAI University",
+   "Bachelor in Psychologie",
+   "2017 – 2021"
+  ]
+ ]
 };
 
 export const en = {
@@ -255,98 +189,32 @@ export const en = {
  "w3": "Design lead from the first concept to developer handoff.",
  "conf": "<b>Confidential.</b> Ongoing project – work-in-progress screens with test data, not the final product. Please do not share.",
  "wm": "CONFIDENTIAL · WORK IN PROGRESS",
- "xpWork": "Work experience",
- "xpEdu": "Education",
- "xpSkills": "Skills",
- "xpTools": "Tools",
- "xpLang": "Languages",
- "jobs": [
-  {
-   "n": "Ginmon",
-   "r": "UI/UX Designer · Full-time",
-   "y": "Jan 2025 – present",
-   "tags": [
-    "Sole designer",
-    "3 apps · 3 websites",
-    "2 design systems"
-   ],
-   "b": [
-    "Sole design owner for three fintech products – Ginmon B2C, Ginmon Technology and apeiron Wealth, all live.",
-    "Design lead for the launch of the Altersvorsorgedepot (Germany’s new pension depot): planning, specification, approvals, onboarding and client account.",
-    "Turned complex, regulated processes into clear flows: onboarding, risk profiling, portfolio management, tax exemptions, payout and account closure – backed by PostHog analytics.",
-    "Built and maintain two design systems with component libraries, design tokens and responsive patterns.",
-    "Brand and web presence for Ginmon Technology and apeiron Wealth: logos, three Framer websites, illustrations and animations.",
-    "AI-assisted workflow: moved prototyping, design and web coding from Figma to Claude; took over product management tasks."
-   ]
-  },
-  {
-   "n": "Freelance",
-   "r": "UI/UX Designer · Part-time",
-   "y": "2023 – 2024",
-   "tags": [],
-   "b": [
-    "Landing pages, websites and product interfaces for international clients – from requirements to developer handoff.",
-    "Alongside: content creator – branding (logo, colour concept, identity) plus posts, stories and reels for Instagram."
-   ]
-  },
-  {
-   "n": "Digital Dealerz",
-   "r": "Web &amp; UX Designer · Ukraine",
-   "y": "Aug 2021 – Apr 2022",
-   "tags": [],
-   "b": [
-    "Sole designer in a fast-paced studio: 4–5 client projects a month, from landing pages to online shops.",
-    "UX research, prototypes, user flows and UX audits in Figma; implementation with developers in WordPress."
-   ]
-  },
-  {
-   "n": "HowSimpl",
-   "r": "UI/UX Designer · Part-time",
-   "y": "Aug 2021 – Apr 2022",
-   "tags": [],
-   "b": [
-    "Online shops and corporate websites for a marketing agency’s clients."
-   ]
-  }
- ],
- "edu": [
-  {
-   "n": "KhAI University",
-   "r": "Bachelor in Psychology",
-   "y": "2017 – 2021"
-  },
-  {
-   "n": "Study Kvo",
-   "r": "Web design course",
-   "y": "2020 – 2021"
-  }
- ],
- "skills": [
-  [
-   "Design",
-   "UX design · UI design · Design systems · Prototyping · Mobile &amp; web · Product design"
-  ],
-  [
-   "UX &amp; product",
-   "User flows · UX research · UX audits · Developer handoff"
-  ],
-  [
-   "Brand &amp; content",
-   "Branding &amp; logo · Illustration · Animation · Social media"
-  ],
-  [
-   "AI &amp; data",
-   "AI-assisted design · Vibe coding · Product analytics"
-  ],
-  [
-   "Domain",
-   "Fintech · Wealth management · Retirement savings · B2B &amp; B2C"
-  ]
- ],
  "fLab": "Contact",
  "fSub": "The quickest way to reach me is by email or LinkedIn. I usually reply within one or two working days.",
  "fMail": "Email",
  "fLoc": "Location",
  "fLocV": "Frankfurt, Germany · German &amp; English",
- "fTop": "Back to top ↑"
+ "fTop": "Back to top ↑",
+ "jobs": [
+  [
+   "Ginmon",
+   "UI/UX Designer",
+   "Jan 2025 – present"
+  ],
+  [
+   "Freelance",
+   "UI/UX Designer",
+   "2023 – 2024"
+  ],
+  [
+   "Digital Dealerz",
+   "Web &amp; UX Designer",
+   "2021 – 2022"
+  ],
+  [
+   "KhAI University",
+   "Bachelor in Psychology",
+   "2017 – 2021"
+  ]
+ ]
 };
