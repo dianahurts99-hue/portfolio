@@ -208,13 +208,19 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
 @media(max-width:560px){.job{grid-template-columns:minmax(0,1fr) auto}.job .r{grid-column:1/-1;grid-row:2}}
 
 /* ── Kontakt ────────────────────────────────────────── */
-.fz{display:flex;flex-direction:column;align-items:center;text-align:center}
-.fq{font-size:clamp(16px,1.6vw,19px);color:var(--d-mute)}
-.fm{margin-top:16px;font:600 min(60px,max(18px,calc((100vw - 48px) / 16.5)))/1.12 var(--h);white-space:nowrap;letter-spacing:-.045em;color:var(--d-ink);text-decoration:none;border-bottom:3px solid var(--mint);padding-bottom:4px;transition:color .25s}
-.fm:hover{color:var(--mint)}
-.fx{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-weight:500}
-.fx a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.fx a:hover{color:var(--mint)}
-footer .fine{margin-top:clamp(56px,8vw,96px);align-self:stretch;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:20px;border-top:1px solid var(--d-line);color:var(--d-mute);font-size:var(--t-small);text-align:left}
+.kc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center;padding:clamp(28px,5vw,64px);border-radius:var(--r-lg);background:#fff;color:#0d0d0d}
+.kc h2{margin-top:12px;font-size:clamp(28px,3.2vw,44px);max-width:16ch}
+.kl{display:inline-flex;align-items:center;gap:8px;color:#5c5c5c!important}.kl::before{content:"";width:7px;height:7px;border-radius:50%;background:#0d0d0d}
+.ks{margin-top:16px;color:#5c5c5c;max-width:42ch}
+.kr{display:grid;gap:10px}
+.kr a{display:grid;grid-template-columns:6em minmax(0,1fr) 1.5em;gap:14px;align-items:center;min-height:56px;padding:0 22px;border-radius:16px;background:#f1f1ef;color:#0d0d0d;text-decoration:none;font-size:16px;transition:background .2s}
+.kr a:hover{background:#e6e6e3}
+.kr .k{color:#5c5c5c;font-size:var(--t-small)}.kr .v{font-weight:500;overflow-wrap:anywhere}.kr .ar{text-align:right;color:#5c5c5c}
+.kr .km{background:#0d0d0d;color:#f1f1ef;min-height:64px}.kr .km:hover{background:#262626}.kr .km .k,.kr .km .ar{color:#a3a3a3}
+.kr .km .v{font-size:17px}
+@media(max-width:800px){.kc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.kc{padding:24px 18px}.kr a{grid-template-columns:minmax(0,1fr) 1.2em;gap:2px 10px;padding:12px 16px}.kr .k{grid-column:1/-1;font-size:12px}.kr .km .v{font-size:16px}}
+footer .fine{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--d-mute);font-size:var(--t-small)}
 footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
 
 /* ── Mobil & Bewegung ──────────────────────────────── */
@@ -362,10 +368,20 @@ footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
 </section>
 
 <footer class="band" id="kontakt">
-  <div class="in fz">
-    <p class="fq"><Fragment set:html={t.foot} /></p>
-    <a class="fm" href="mailto:dianaryazantseva99@gmail.com">dianaryazantseva99@gmail.com</a>
-    <p class="fx"><a href="https://www.linkedin.com/in/diana-riazantseva-645a27232/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.behance.net/dianariazantseva" target="_blank" rel="noopener">Behance ↗</a><a href={t.cvUrl} download><Fragment set:html={t.cv} /> (PDF) ↓</a></p>
+  <div class="in">
+    <div class="kc">
+      <div>
+        <p class="lab kl"><Fragment set:html={t.fLab} /></p>
+        <h2><Fragment set:html={t.foot} /></h2>
+        <p class="ks"><Fragment set:html={t.fSub} /></p>
+      </div>
+      <div class="kr">
+        <a class="km" href="mailto:dianaryazantseva99@gmail.com"><span class="k"><Fragment set:html={t.fMail} /></span><span class="v">dianaryazantseva99<wbr>@gmail.com</span><span class="ar">→</span></a>
+        <a href="https://www.linkedin.com/in/diana-riazantseva-645a27232/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">diana-riazantseva</span><span class="ar">↗</span></a>
+        <a href="https://www.behance.net/dianariazantseva" target="_blank" rel="noopener"><span class="k">Behance</span><span class="v">dianariazantseva</span><span class="ar">↗</span></a>
+        <a href={t.cvUrl} download><span class="k"><Fragment set:html={t.cv} /></span><span class="v"><Fragment set:html={t.cvV} /></span><span class="ar">↓</span></a>
+      </div>
+    </div>
     <div class="fine"><span>© <span id="yr">2026</span> Diana Riazantseva · <Fragment set:html={t.fCity} /></span><a href="#top"><Fragment set:html={t.fTop} /></a></div>
   </div>
 </footer>
