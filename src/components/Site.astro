@@ -239,7 +239,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
       <div class="intro">
         <div class="who"><img class="ava" src="/me.jpg" alt={t.ava}><p><strong>Diana Riazantseva</strong><span><Fragment set:html={t.roleLine} /></span></p></div>
         <div><h1 class="say"><Fragment set:html={t.say} /></h1><p class="sub"><Fragment set:html={t.saySub} /></p></div>
-        <div class="cta"><a class="pill" href="#projekte"><Fragment set:html={t.cta1} /></a><a class="pill o" href="/Diana_Riazantseva_CV.pdf" download><Fragment set:html={t.cv} /> (PDF) ↓</a></div>
+        <div class="cta"><a class="pill" href="#projekte"><Fragment set:html={t.cta1} /></a><a class="pill o" href={t.cvUrl} download><Fragment set:html={t.cv} /> (PDF) ↓</a></div>
       </div>
       <div class="stage" aria-label={t.stage}>
         <i></i><i></i><i></i><i></i>
@@ -373,7 +373,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
         <a href="mailto:dianaryazantseva99@gmail.com"><span class="k"><Fragment set:html={t.fMail} /></span><span class="v">dianaryazantseva99@gmail.com</span><span class="ar">→</span></a>
         <a href="https://www.linkedin.com/in/diana-riazantseva-645a27232/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">diana-riazantseva</span><span class="ar">↗</span></a>
         <a href="https://www.behance.net/dianariazantseva" target="_blank" rel="noopener"><span class="k">Behance</span><span class="v">dianariazantseva</span><span class="ar">↗</span></a>
-        <a href="/Diana_Riazantseva_CV.pdf" download><span class="k"><Fragment set:html={t.cv} /></span><span class="v"><Fragment set:html={t.cvV} /></span><span class="ar">↓</span></a>
+        <a href={t.cvUrl} download><span class="k"><Fragment set:html={t.cv} /></span><span class="v"><Fragment set:html={t.cvV} /></span><span class="ar">↓</span></a>
         <div><span class="k"><Fragment set:html={t.fLoc} /></span><span class="v"><Fragment set:html={t.fLocV} /></span></div>
       </div>
     </div>
