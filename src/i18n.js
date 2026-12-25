@@ -11,7 +11,7 @@ export const de = {
  "projsub": "Jedes Projekt läuft als Prototyp aus echten Screens.",
  "s3": "Website, Branding &amp; Logo, Illustration, Motion",
  "langs": "Ukrainisch und Russisch (Muttersprache) · Englisch B2 · Deutsch B2",
- "foot": "Lass uns etwas <em>Vertrauenswürdiges</em> bauen.",
+ "foot": "Sie suchen eine Designerin für Ihr Finanzprodukt? Ich freue mich auf Ihre Nachricht.",
  "c3h": "Die B2B-Marke hinter der White-Label-Plattform",
  "c1h": "Geldanlage für Privatkunden – in wenigen Taps",
  "f1": "Produkte in alleiniger Design-Verantwortung",
@@ -166,7 +166,13 @@ export const de = {
    "Domäne",
    "Fintech · Vermögensverwaltung · Altersvorsorge · B2B &amp; B2C"
   ]
- ]
+ ],
+ "fLab": "Kontakt",
+ "fSub": "Am schnellsten erreichen Sie mich per E-Mail oder LinkedIn. Ich antworte in der Regel innerhalb von ein bis zwei Werktagen.",
+ "fMail": "E-Mail",
+ "fLoc": "Standort",
+ "fLocV": "Frankfurt am Main · Deutsch &amp; Englisch",
+ "fTop": "Nach oben ↑"
 };
 
 export const en = {
@@ -181,7 +187,7 @@ export const en = {
  "projsub": "Each project runs as a prototype built from real screens.",
  "s3": "Website, branding &amp; logo, illustration, motion",
  "langs": "Ukrainian and Russian (native) · English B2 · German B2",
- "foot": "Let’s build something <em>trustworthy</em>.",
+ "foot": "Looking for a designer for your financial product? I’d love to hear from you.",
  "c3h": "The B2B brand behind the white-label platform",
  "c1h": "Investing for retail clients – in a few taps",
  "f1": "products with sole design ownership",
@@ -336,5 +342,11 @@ export const en = {
    "Domain",
    "Fintech · Wealth management · Retirement savings · B2B &amp; B2C"
   ]
- ]
+ ],
+ "fLab": "Contact",
+ "fSub": "The quickest way to reach me is by email or LinkedIn. I usually reply within one or two working days.",
+ "fMail": "Email",
+ "fLoc": "Location",
+ "fLocV": "Frankfurt, Germany · German &amp; English",
+ "fTop": "Back to top ↑"
 };
