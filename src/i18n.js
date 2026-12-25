@@ -4,7 +4,7 @@ export const de = {
  "c2p": "Parent für Finanzberater, Apartment für Endkunden – mit gemeinsamem Designsystem. Im Prototyp: Ein Berater stellt ein Modellportfolio zusammen und sendet den Vorschlag zur Freigabe.",
  "nowp": "Die staatlich geförderte Rentenreform löst das Riester-Modell ab. Ich verantworte das Design für Onboarding, Kundenkonto und Investmentprozesse – unter festem Marktstart-Termin.",
  "xpp": "Vom Web Design über Freelance zur alleinigen Design-Verantwortung im Wealthtech. Seit 2025 auch Product-Management-Aufgaben und ein AI-first-Workflow mit Claude.",
- "say": "Ich gestalte Finanzprodukte, denen Menschen <em>vertrauen</em> – Apps, Plattformen und Marken für Fintech und Wealthtech.",
+ "say": "Ich gestalte Finanzprodukte, denen Menschen <em>vertrauen</em>.",
  "c1p": "Robo-Advisory-App und Website mit eigenem Designsystem. Im Prototyp: der Einzahlungs-Flow vom Betrag bis zur Bestätigung.",
  "c3p": "Website, Logo und Motion für den B2B-Anbieter von Brokerage und Vermögensverwaltung zum Einbetten.",
  "role": "UI/UX &amp; Brand Designerin <br>für Fintech &amp; Wealthtech",
@@ -106,7 +106,9 @@ export const de = {
    "Bachelor in Psychologie",
    "2017 – 2021"
   ]
- ]
+ ],
+ "roleLine": "UI/UX &amp; Brand Designerin · Frankfurt am Main",
+ "saySub": "Apps, Plattformen und Marken für Fintech und Wealthtech – von der ersten Idee bis zum Launch."
 };
 
 export const en = {
@@ -114,7 +116,7 @@ export const en = {
  "c2p": "Parent for financial advisors, Apartment for end clients – sharing one design system. In the prototype: an advisor builds a model portfolio and sends the proposal for approval.",
  "nowp": "A state-subsidised pension reform replaces the Riester model. I own the design for onboarding, the client account and investment flows – against a fixed market launch date.",
  "xpp": "From web design and freelancing to sole design ownership in wealthtech. Since 2025 also product management tasks and an AI-first workflow with Claude.",
- "say": "I design financial products people <em>trust</em> – apps, platforms and brands for fintech and wealthtech.",
+ "say": "I design financial products people <em>trust</em>.",
  "c1p": "Robo-advisor app and website with its own design system. In the prototype: the deposit flow from amount to confirmation.",
  "c3p": "Website, logo and motion for a B2B provider of embeddable brokerage and wealth management.",
  "role": "UI/UX &amp; Brand Designer <br>for Fintech &amp; Wealthtech",
@@ -216,5 +218,7 @@ export const en = {
    "Bachelor in Psychology",
    "2017 – 2021"
   ]
- ]
+ ],
+ "roleLine": "UI/UX &amp; Brand Designer · Frankfurt, Germany",
+ "saySub": "Apps, platforms and brands for fintech and wealthtech – from first idea to launch."
 };
