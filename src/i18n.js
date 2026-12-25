@@ -7,7 +7,6 @@ export const de = {
  "say": "Ich gestalte Finanzprodukte, denen Menschen <em>vertrauen</em>.",
  "c1p": "Robo-Advisory-App und Website mit eigenem Designsystem. Im Prototyp: der Einzahlungs-Flow vom Betrag bis zur Bestätigung.",
  "c3p": "Website, Logo und Motion für den B2B-Anbieter von Brokerage und Vermögensverwaltung zum Einbetten.",
- "role": "UI/UX &amp; Brand Designerin <br>für Fintech &amp; Wealthtech",
  "projsub": "Jedes Projekt läuft als Prototyp aus echten Screens.",
  "s3": "Website, Branding &amp; Logo, Illustration, Motion",
  "langs": "Ukrainisch und Russisch (Muttersprache) · Englisch B2 · Deutsch B2",
@@ -26,7 +25,7 @@ export const de = {
  "alt13c": "Berater-Portal: Prüfen und senden",
  "alt13": "Ginmon App: Einzahlungsübersicht",
  "ava": "Porträt von Diana Riazantseva",
- "title": "Diana Riazantseva portfolio",
+ "title": "Diana Riazantseva – UI/UX & Brand Designerin für Fintech",
  "altaww": "apeiron Website, Startseite",
  "f4": "Launch Altersvorsorgedepot",
  "alt3": "Einzahlung: Betrag gewählt",
@@ -41,12 +40,10 @@ export const de = {
  "alt13b": "Einzahlungsübersicht",
  "alt15": "Auftrag erfolgreich",
  "alt1": "Einzahlung: Betrag",
- "city": "Frankfurt am Main",
  "f2": "Apps und Websites",
  "a24": "AVD: Risikoprofil",
  "cta1": "Projekte ansehen",
  "a20": "AVD: Kundendaten",
- "hi": "Hallo, ich bin",
  "f3": "Designsysteme",
  "fl3": "Risikoprofil",
  "lab": "[ Aktuell ]",
@@ -108,7 +105,8 @@ export const de = {
   ]
  ],
  "roleLine": "UI/UX &amp; Brand Designerin · Frankfurt am Main",
- "saySub": "Apps, Plattformen und Marken für Fintech und Wealthtech – von der ersten Idee bis zum Launch."
+ "saySub": "Apps, Plattformen und Marken für Fintech und Wealthtech – von der ersten Idee bis zum Launch.",
+ "metaDesc": "Portfolio von Diana Riazantseva, UI/UX & Brand Designerin in Frankfurt: Apps, Plattformen und Marken für Fintech und Wealthtech."
 };
 
 export const en = {
@@ -119,7 +117,6 @@ export const en = {
  "say": "I design financial products people <em>trust</em>.",
  "c1p": "Robo-advisor app and website with its own design system. In the prototype: the deposit flow from amount to confirmation.",
  "c3p": "Website, logo and motion for a B2B provider of embeddable brokerage and wealth management.",
- "role": "UI/UX &amp; Brand Designer <br>for Fintech &amp; Wealthtech",
  "projsub": "Each project runs as a prototype built from real screens.",
  "s3": "Website, branding &amp; logo, illustration, motion",
  "langs": "Ukrainian and Russian (native) · English B2 · German B2",
@@ -138,7 +135,7 @@ export const en = {
  "alt13c": "Advisor portal: review and send",
  "alt13": "Ginmon app: deposit summary",
  "ava": "Portrait of Diana Riazantseva",
- "title": "Diana Riazantseva portfolio",
+ "title": "Diana Riazantseva – UI/UX & Brand Designer for Fintech",
  "altaww": "apeiron website, home page",
  "f4": "launch of a state-backed pension product",
  "alt3": "Deposit: amount selected",
@@ -153,12 +150,10 @@ export const en = {
  "alt13b": "Deposit summary",
  "alt15": "Order successful",
  "alt1": "Deposit: amount",
- "city": "Frankfurt, Germany",
  "f2": "apps and websites",
  "a24": "Pension depot: risk profile",
  "cta1": "View projects",
  "a20": "Pension depot: client data",
- "hi": "Hi, I’m",
  "f3": "design systems",
  "fl3": "Risk profile",
  "lab": "[ Now ]",
@@ -220,5 +215,6 @@ export const en = {
   ]
  ],
  "roleLine": "UI/UX &amp; Brand Designer · Frankfurt, Germany",
- "saySub": "Apps, platforms and brands for fintech and wealthtech – from first idea to launch."
+ "saySub": "Apps, platforms and brands for fintech and wealthtech – from first idea to launch.",
+ "metaDesc": "Portfolio of Diana Riazantseva, UI/UX & brand designer in Frankfurt: apps, platforms and brands for fintech and wealthtech."
 };
