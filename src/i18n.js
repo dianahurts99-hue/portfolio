@@ -10,7 +10,7 @@ export const de = {
  "projsub": "Jedes Projekt läuft als Prototyp aus echten Screens.",
  "s3": "Website, Branding &amp; Logo, Illustration, Motion",
  "langs": "Ukrainisch und Russisch (Muttersprache) · Englisch B2 · Deutsch B2",
- "foot": "Sie suchen eine Designerin für Ihr Produkt? Ich freue mich auf Ihre Nachricht.",
+ "foot": "Sie suchen eine Designerin für Ihr Produkt?",
  "c3h": "Die B2B-Marke hinter der White-Label-Plattform",
  "c1h": "Geldanlage für Privatkunden – in wenigen Taps",
  "f1": "Produkte in alleiniger Design-Verantwortung",
@@ -109,7 +109,8 @@ export const de = {
  "metaDesc": "Portfolio von Diana Riazantseva, UI/UX & Brand Designerin in Frankfurt: Apps, Plattformen und Marken – von der ersten Idee bis zum Launch.",
  "cv": "Lebenslauf",
  "cvV": "PDF herunterladen",
- "cvUrl": "/Diana_Riazantseva_Lebenslauf.pdf"
+ "cvUrl": "/Diana_Riazantseva_Lebenslauf.pdf",
+ "fCity": "Frankfurt am Main"
 };
 
 export const en = {
@@ -123,7 +124,7 @@ export const en = {
  "projsub": "Each project runs as a prototype built from real screens.",
  "s3": "Website, branding &amp; logo, illustration, motion",
  "langs": "Ukrainian and Russian (native) · English B2 · German B2",
- "foot": "Looking for a designer for your product? I’d love to hear from you.",
+ "foot": "Looking for a designer for your product?",
  "c3h": "The B2B brand behind the white-label platform",
  "c1h": "Investing for retail clients – in a few taps",
  "f1": "products with sole design ownership",
@@ -222,5 +223,6 @@ export const en = {
  "metaDesc": "Portfolio of Diana Riazantseva, UI/UX & brand designer in Frankfurt: apps, platforms and brands – from first idea to launch.",
  "cv": "CV",
  "cvV": "Download PDF",
- "cvUrl": "/Diana_Riazantseva_CV.pdf"
+ "cvUrl": "/Diana_Riazantseva_CV.pdf",
+ "fCity": "Frankfurt, Germany"
 };
