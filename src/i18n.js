@@ -10,7 +10,7 @@ export const de = {
  "role": "UI/UX &amp; Brand Designerin <br>für Fintech &amp; Wealthtech",
  "projsub": "Jedes Projekt läuft als Prototyp aus echten Screens.",
  "s3": "Website, Branding &amp; Logo, Illustration, Motion",
- "langs": "Ukrainisch, Russisch · Englisch B2 · Deutsch B1.2",
+ "langs": "Ukrainisch und Russisch (Muttersprache) · Englisch B2 · Deutsch B2",
  "foot": "Lass uns etwas <em>Vertrauenswürdiges</em> bauen.",
  "c3h": "Die B2B-Marke hinter der White-Label-Plattform",
  "c1h": "Geldanlage für Privatkunden – in wenigen Taps",
@@ -26,7 +26,6 @@ export const de = {
  "alt13c": "Berater-Portal: Prüfen und senden",
  "alt13": "Ginmon App: Einzahlungsübersicht",
  "ava": "Porträt von Diana Riazantseva",
- "j1": "UI/UX &amp; Brand Designerin",
  "title": "Diana Riazantseva portfolio",
  "altaww": "apeiron Website, Startseite",
  "f4": "Launch Altersvorsorgedepot",
@@ -34,7 +33,6 @@ export const de = {
  "alt19": "Ginmon App im Dunkelmodus",
  "alt5": "Einzahlungsart auswählen",
  "a22": "AVD: Beitrag und Zulagen",
- "j4": "Bachelor in Psychologie",
  "a27": "AVD: Vorsorgevorschlag",
  "stage": "Vorschau der Projekte",
  "fl2": "Beitrag &amp; Zulagen",
@@ -49,11 +47,8 @@ export const de = {
  "cta1": "Projekte ansehen",
  "a20": "AVD: Kundendaten",
  "hi": "Hallo, ich bin",
- "j3": "Web Designerin",
  "f3": "Designsysteme",
- "j2": "Selbstständig",
  "fl3": "Risikoprofil",
- "heute": "2025 – heute",
  "lab": "[ Aktuell ]",
  "fl1": "Kundendaten",
  "nav3": "Erfahrung",
@@ -83,7 +78,95 @@ export const de = {
  "w3t": "Verantwortung",
  "w3": "Design-Lead vom ersten Konzept bis zur Übergabe an die Entwicklung.",
  "conf": "<b>Vertraulich.</b> Laufendes Projekt – gezeigt werden Arbeitsstände mit Testdaten, nicht der finale Stand. Bitte nicht weitergeben.",
- "wm": "VERTRAULICH · ARBEITSSTAND"
+ "wm": "VERTRAULICH · ARBEITSSTAND",
+ "xpWork": "Berufserfahrung",
+ "xpEdu": "Ausbildung",
+ "xpSkills": "Kompetenzen",
+ "xpTools": "Tools",
+ "xpLang": "Sprachen",
+ "jobs": [
+  {
+   "n": "Ginmon",
+   "r": "UI/UX Designerin · Vollzeit",
+   "y": "Jan 2025 – heute",
+   "tags": [
+    "Alleinige Designerin",
+    "3 Apps · 3 Websites",
+    "2 Designsysteme"
+   ],
+   "b": [
+    "Alleinige Design-Verantwortung für drei Fintech-Produkte – Ginmon B2C, Ginmon Technology und apeiron Wealth, alle live.",
+    "Design-Lead für den Launch des Altersvorsorgedepots: Planung, Spezifikation, Freigaben, Onboarding und Kundenkonto.",
+    "Komplexe, regulierte Prozesse als klare Flows: Onboarding, Risikoprofil, Portfolio-Management, Freistellungsauftrag, Auszahlung und Kontoschließung – gestützt auf PostHog-Analytics.",
+    "Zwei Designsysteme aufgebaut und gepflegt: Komponentenbibliotheken, Design Tokens und responsive Patterns.",
+    "Marke und Webauftritt für Ginmon Technology und apeiron Wealth: Logos, drei Framer-Websites, Illustrationen und Animationen.",
+    "AI-gestützter Workflow: Prototyping, Design und Web-Coding von Figma zu Claude verlagert; Product-Management-Aufgaben übernommen."
+   ]
+  },
+  {
+   "n": "Freelance",
+   "r": "UI/UX Designerin · Teilzeit",
+   "y": "2023 – 2024",
+   "tags": [],
+   "b": [
+    "Landingpages, Websites und Produkt-Interfaces für internationale Kunden – von den Anforderungen bis zur Übergabe an die Entwicklung.",
+    "Parallel als Content Creator: Branding (Logo, Farbkonzept, Identität) sowie Posts, Stories und Reels für Instagram."
+   ]
+  },
+  {
+   "n": "Digital Dealerz",
+   "r": "Web &amp; UX Designerin · Ukraine",
+   "y": "Aug 2021 – Apr 2022",
+   "tags": [],
+   "b": [
+    "Alleinige Designerin in einem schnellen Studio: 4–5 Kundenprojekte pro Monat, von Landingpages bis Onlineshops.",
+    "UX-Research, Prototypen, User Flows und UX-Audits in Figma; Umsetzung gemeinsam mit Entwicklern in WordPress."
+   ]
+  },
+  {
+   "n": "HowSimpl",
+   "r": "UI/UX Designerin · Teilzeit",
+   "y": "Aug 2021 – Apr 2022",
+   "tags": [],
+   "b": [
+    "Onlineshops und Unternehmenswebsites für die Kunden einer Marketingagentur."
+   ]
+  }
+ ],
+ "edu": [
+  {
+   "n": "KhAI University",
+   "r": "Bachelor in Psychologie",
+   "y": "2017 – 2021"
+  },
+  {
+   "n": "Study Kvo",
+   "r": "Web-Design-Kurs",
+   "y": "2020 – 2021"
+  }
+ ],
+ "skills": [
+  [
+   "Design",
+   "UX Design · UI Design · Designsysteme · Prototyping · Mobile &amp; Web · Product Design"
+  ],
+  [
+   "UX &amp; Produkt",
+   "User Flows · UX-Research · UX-Audits · Developer Handoff"
+  ],
+  [
+   "Marke &amp; Content",
+   "Branding &amp; Logo · Illustration · Animation · Social Media"
+  ],
+  [
+   "AI &amp; Daten",
+   "AI-gestütztes Design · Vibe Coding · Product Analytics"
+  ],
+  [
+   "Domäne",
+   "Fintech · Vermögensverwaltung · Altersvorsorge · B2B &amp; B2C"
+  ]
+ ]
 };
 
 export const en = {
@@ -97,7 +180,7 @@ export const en = {
  "role": "UI/UX &amp; Brand Designer <br>for Fintech &amp; Wealthtech",
  "projsub": "Each project runs as a prototype built from real screens.",
  "s3": "Website, branding &amp; logo, illustration, motion",
- "langs": "Ukrainian, Russian · English B2 · German B1.2",
+ "langs": "Ukrainian and Russian (native) · English B2 · German B2",
  "foot": "Let’s build something <em>trustworthy</em>.",
  "c3h": "The B2B brand behind the white-label platform",
  "c1h": "Investing for retail clients – in a few taps",
@@ -113,7 +196,6 @@ export const en = {
  "alt13c": "Advisor portal: review and send",
  "alt13": "Ginmon app: deposit summary",
  "ava": "Portrait of Diana Riazantseva",
- "j1": "UI/UX &amp; Brand Designer",
  "title": "Diana Riazantseva portfolio",
  "altaww": "apeiron website, home page",
  "f4": "launch of a state-backed pension product",
@@ -121,7 +203,6 @@ export const en = {
  "alt19": "Ginmon app in dark mode",
  "alt5": "Choose deposit method",
  "a22": "Pension depot: contribution and grants",
- "j4": "Bachelor in Psychology",
  "a27": "Pension depot: proposal",
  "stage": "Project preview",
  "fl2": "Contribution &amp; grants",
@@ -136,11 +217,8 @@ export const en = {
  "cta1": "View projects",
  "a20": "Pension depot: client data",
  "hi": "Hi, I’m",
- "j3": "Web Designer",
  "f3": "design systems",
- "j2": "Self-employed",
  "fl3": "Risk profile",
- "heute": "2025 – present",
  "lab": "[ Now ]",
  "fl1": "Client data",
  "nav3": "Experience",
@@ -170,5 +248,93 @@ export const en = {
  "w3t": "Ownership",
  "w3": "Design lead from the first concept to developer handoff.",
  "conf": "<b>Confidential.</b> Ongoing project – work-in-progress screens with test data, not the final product. Please do not share.",
- "wm": "CONFIDENTIAL · WORK IN PROGRESS"
+ "wm": "CONFIDENTIAL · WORK IN PROGRESS",
+ "xpWork": "Work experience",
+ "xpEdu": "Education",
+ "xpSkills": "Skills",
+ "xpTools": "Tools",
+ "xpLang": "Languages",
+ "jobs": [
+  {
+   "n": "Ginmon",
+   "r": "UI/UX Designer · Full-time",
+   "y": "Jan 2025 – present",
+   "tags": [
+    "Sole designer",
+    "3 apps · 3 websites",
+    "2 design systems"
+   ],
+   "b": [
+    "Sole design owner for three fintech products – Ginmon B2C, Ginmon Technology and apeiron Wealth, all live.",
+    "Design lead for the launch of the Altersvorsorgedepot (Germany’s new pension depot): planning, specification, approvals, onboarding and client account.",
+    "Turned complex, regulated processes into clear flows: onboarding, risk profiling, portfolio management, tax exemptions, payout and account closure – backed by PostHog analytics.",
+    "Built and maintain two design systems with component libraries, design tokens and responsive patterns.",
+    "Brand and web presence for Ginmon Technology and apeiron Wealth: logos, three Framer websites, illustrations and animations.",
+    "AI-assisted workflow: moved prototyping, design and web coding from Figma to Claude; took over product management tasks."
+   ]
+  },
+  {
+   "n": "Freelance",
+   "r": "UI/UX Designer · Part-time",
+   "y": "2023 – 2024",
+   "tags": [],
+   "b": [
+    "Landing pages, websites and product interfaces for international clients – from requirements to developer handoff.",
+    "Alongside: content creator – branding (logo, colour concept, identity) plus posts, stories and reels for Instagram."
+   ]
+  },
+  {
+   "n": "Digital Dealerz",
+   "r": "Web &amp; UX Designer · Ukraine",
+   "y": "Aug 2021 – Apr 2022",
+   "tags": [],
+   "b": [
+    "Sole designer in a fast-paced studio: 4–5 client projects a month, from landing pages to online shops.",
+    "UX research, prototypes, user flows and UX audits in Figma; implementation with developers in WordPress."
+   ]
+  },
+  {
+   "n": "HowSimpl",
+   "r": "UI/UX Designer · Part-time",
+   "y": "Aug 2021 – Apr 2022",
+   "tags": [],
+   "b": [
+    "Online shops and corporate websites for a marketing agency’s clients."
+   ]
+  }
+ ],
+ "edu": [
+  {
+   "n": "KhAI University",
+   "r": "Bachelor in Psychology",
+   "y": "2017 – 2021"
+  },
+  {
+   "n": "Study Kvo",
+   "r": "Web design course",
+   "y": "2020 – 2021"
+  }
+ ],
+ "skills": [
+  [
+   "Design",
+   "UX design · UI design · Design systems · Prototyping · Mobile &amp; web · Product design"
+  ],
+  [
+   "UX &amp; product",
+   "User flows · UX research · UX audits · Developer handoff"
+  ],
+  [
+   "Brand &amp; content",
+   "Branding &amp; logo · Illustration · Animation · Social media"
+  ],
+  [
+   "AI &amp; data",
+   "AI-assisted design · Vibe coding · Product analytics"
+  ],
+  [
+   "Domain",
+   "Fintech · Wealth management · Retirement savings · B2B &amp; B2C"
+  ]
+ ]
 };

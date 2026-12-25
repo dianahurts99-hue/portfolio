@@ -149,14 +149,24 @@ h1{font-size:clamp(46px,10.4vw,150px);letter-spacing:-.06em;line-height:.95;marg
 /* Erfahrung */
 .xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:clamp(28px,5vw,80px)}
 .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
-.job:first-child{border-top:1px solid var(--line)}
+.xh{font:600 13px var(--h);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:44px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.xp>div:last-child>.xh:first-child{margin-top:6px}
+.xp>div:first-child{align-self:start;position:sticky;top:96px}
+.jt{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.jt span{padding:4px 10px;border-radius:999px;background:var(--paper);font-size:13px;color:var(--mute)}
+.jb{grid-column:1/-1;margin:0;padding:0 0 0 18px;display:grid;gap:6px;color:var(--mute);font-size:15px;line-height:1.5;max-width:68ch}
+.jb li::marker{color:#9bd894}
+.sk{margin:0;display:grid}
+.sk div{display:grid;grid-template-columns:10em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sk dt{font-weight:500}.sk dd{margin:0;color:var(--mute)}
+@media(max-width:560px){.sk div{grid-template-columns:minmax(0,1fr);gap:2px}}
 .job .n{font:500 18px var(--h);letter-spacing:-.02em}
 .job .r{color:var(--mute)}
 .job .y{color:var(--mute);font-size:14px;text-align:right;white-space:nowrap}
-.tools{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.tools{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
 .tools span{padding:7px 14px;border-radius:999px;background:var(--paper);font-size:14px}
 .langs{margin-top:16px;color:var(--mute);font-size:15px}
-@media(max-width:800px){.xp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.xp{grid-template-columns:minmax(0,1fr)}.xp>div:first-child{position:static}}
 @media(max-width:560px){.job{grid-template-columns:minmax(0,1fr) auto}.job .r{grid-column:1/-1;grid-row:2}}
 
 /* Kontakt */
@@ -357,11 +367,23 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
       <p class="mute" style="margin-top:14px"><Fragment set:html={t.xpp} /></p>
     </div>
     <div>
-      <div class="job"><span class="n">Ginmon</span><span class="r"><Fragment set:html={t.j1} /></span><span class="y"><Fragment set:html={t.heute} /></span></div>
-      <div class="job"><span class="n"><Fragment set:html={t.j2} /></span><span class="r">Freelance UX/UI &amp; Content</span><span class="y">2023 – 2024</span></div>
-      <div class="job"><span class="n">Digital Dealerz</span><span class="r"><Fragment set:html={t.j3} /></span><span class="y">2021 – 2022</span></div>
-      <div class="job"><span class="n">KhAI University</span><span class="r"><Fragment set:html={t.j4} /></span><span class="y">2017 – 2021</span></div>
-      <div class="tools"><span>Figma</span><span>Framer</span><span>Claude</span><span>PostHog</span><span>Illustrator</span><span>Photoshop</span><span>Jira</span></div>
+      <h3 class="xh">{t.xpWork}</h3>
+      {t.jobs.map((j) => (
+        <div class="job">
+          <span class="n">{j.n}</span><span class="r" set:html={j.r}></span><span class="y">{j.y}</span>
+          {j.tags.length > 0 && <div class="jt">{j.tags.map((g) => <span>{g}</span>)}</div>}
+          <ul class="jb">{j.b.map((x) => <li set:html={x}></li>)}</ul>
+        </div>
+      ))}
+      <h3 class="xh">{t.xpEdu}</h3>
+      {t.edu.map((j) => (
+        <div class="job"><span class="n">{j.n}</span><span class="r">{j.r}</span><span class="y">{j.y}</span></div>
+      ))}
+      <h3 class="xh">{t.xpSkills}</h3>
+      <dl class="sk">{t.skills.map(([k, v]) => <div><dt set:html={k}></dt><dd set:html={v}></dd></div>)}</dl>
+      <h3 class="xh">{t.xpTools}</h3>
+      <div class="tools"><span>Figma</span><span>Framer</span><span>Claude</span><span>ChatGPT</span><span>PostHog</span><span>Illustrator</span><span>Photoshop</span><span>Tilda</span><span>Jira</span><span>Slack</span><span>Brevo</span></div>
+      <h3 class="xh">{t.xpLang}</h3>
       <p class="langs"><Fragment set:html={t.langs} /></p>
     </div>
   </div>
