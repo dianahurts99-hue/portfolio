@@ -106,7 +106,9 @@ export const de = {
  ],
  "roleLine": "UI/UX &amp; Brand Designerin · Frankfurt am Main",
  "saySub": "Apps, Plattformen und Marken für Fintech und Wealthtech – von der ersten Idee bis zum Launch.",
- "metaDesc": "Portfolio von Diana Riazantseva, UI/UX & Brand Designerin in Frankfurt: Apps, Plattformen und Marken für Fintech und Wealthtech."
+ "metaDesc": "Portfolio von Diana Riazantseva, UI/UX & Brand Designerin in Frankfurt: Apps, Plattformen und Marken für Fintech und Wealthtech.",
+ "cv": "Lebenslauf",
+ "cvV": "PDF herunterladen (Englisch)"
 };
 
 export const en = {
@@ -216,5 +218,7 @@ export const en = {
  ],
  "roleLine": "UI/UX &amp; Brand Designer · Frankfurt, Germany",
  "saySub": "Apps, platforms and brands for fintech and wealthtech – from first idea to launch.",
- "metaDesc": "Portfolio of Diana Riazantseva, UI/UX & brand designer in Frankfurt: apps, platforms and brands for fintech and wealthtech."
+ "metaDesc": "Portfolio of Diana Riazantseva, UI/UX & brand designer in Frankfurt: apps, platforms and brands for fintech and wealthtech.",
+ "cv": "CV",
+ "cvV": "Download PDF"
 };
