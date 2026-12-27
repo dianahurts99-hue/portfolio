@@ -1,7 +1,7 @@
 // Texte der Website: de = Deutsch, en = Englisch
 export const de = {
  "big": "Psychologin von Haus aus, Designerin aus Überzeugung. Ich verstehe, wie Menschen denken, und übersetze komplexe Abläufe in <em>klare, vertrauenswürdige</em> Produkte – egal in welcher Branche.",
- "c2p": "Parent für Finanzberater, Apartment für Endkunden – mit gemeinsamem Designsystem. Im Prototyp: Ein Berater stellt ein Modellportfolio zusammen und sendet den Vorschlag zur Freigabe.",
+ "c2p": "Parent für Finanzberater, Apartment für Endkunden – beide im Branding des Beraters und mit gemeinsamem Designsystem. Im Prototyp: Ein Kunde eröffnet in der Apartment-App sein erstes Konto, von der Startseite bis zur Eröffnung.",
  "nowp": "Die staatlich geförderte Rentenreform löst das Riester-Modell ab. Ich verantworte das Design für Onboarding, Kundenkonto und Investmentprozesse – unter festem Marktstart-Termin.",
  "xpp": "Onlineshops, Unternehmenswebsites und Fintech-Produkte: vom Web Design über Freelance für internationale Kunden bis zur alleinigen Design-Verantwortung. Seit 2025 auch Product-Management-Aufgaben und ein AI-first-Workflow mit Claude.",
  "say": "Ich mache komplexe Produkte einfach und <em>vertrauenswürdig</em>.",
@@ -110,12 +110,22 @@ export const de = {
  "cv": "Lebenslauf",
  "cvV": "PDF herunterladen",
  "cvUrl": "/Diana_Riazantseva_Lebenslauf.pdf",
- "fCity": "Frankfurt am Main"
+ "fCity": "Frankfurt am Main",
+ "tagParent": "Parent · für Berater",
+ "tagApt": "Apartment · für Kunden",
+ "aa": [
+  "Apartment: Startseite",
+  "Apartment: Kontoauswahl",
+  "Apartment: Eignung",
+  "Apartment: Modellportfolio wählen",
+  "Apartment: Risikostufe",
+  "Apartment: Konto wird eröffnet"
+ ]
 };
 
 export const en = {
  "big": "A psychologist by training, a designer by conviction. I understand how people think and turn complex processes into <em>clear, trustworthy</em> products – in any industry.",
- "c2p": "Parent for financial advisors, Apartment for end clients – sharing one design system. In the prototype: an advisor builds a model portfolio and sends the proposal for approval.",
+ "c2p": "Parent for financial advisors, Apartment for end clients – both in the advisor’s branding, sharing one design system. In the prototype: a client opens their first account in the Apartment app, from the home screen to account opening.",
  "nowp": "A state-subsidised pension reform replaces the Riester model. I own the design for onboarding, the client account and investment flows – against a fixed market launch date.",
  "xpp": "Online shops, corporate websites and fintech products: from web design and freelancing for international clients to sole design ownership. Since 2025 also product management tasks and an AI-first workflow with Claude.",
  "say": "I make complex products simple and <em>trustworthy</em>.",
@@ -224,5 +234,15 @@ export const en = {
  "cv": "CV",
  "cvV": "Download PDF",
  "cvUrl": "/Diana_Riazantseva_CV.pdf",
- "fCity": "Frankfurt, Germany"
+ "fCity": "Frankfurt, Germany",
+ "tagParent": "Parent · for advisors",
+ "tagApt": "Apartment · for clients",
+ "aa": [
+  "Apartment: home",
+  "Apartment: choose account",
+  "Apartment: suitability",
+  "Apartment: choose model portfolio",
+  "Apartment: risk level",
+  "Apartment: account being opened"
+ ]
 };

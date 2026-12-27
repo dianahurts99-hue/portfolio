@@ -143,6 +143,7 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
   .pic.b{min-height:0;padding:28px 18px}
   .pic.b .browser{position:relative;inset:auto!important;width:100%!important}
   .pic.b .bk{display:none}
+  .pic.b .bw.fr{position:relative;inset:auto!important;width:100%!important}
   .case .pic:not(.b){min-height:500px}
 }
 
@@ -168,6 +169,11 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
 .bscr{position:relative;aspect-ratio:11/10;overflow:hidden;background:#fff}
 .web{aspect-ratio:11/8;background-size:100% auto;background-repeat:no-repeat;background-color:#fff;animation:web 18s ease-in-out infinite alternate}
 .web.tall{aspect-ratio:11/9}
+.bscr.app{aspect-ratio:1100/688}
+.bw{position:absolute}.bw .browser{position:relative}.bw.fr{z-index:2}
+.bw .tag{position:absolute;z-index:3;left:12px;top:-13px;padding:6px 12px;border-radius:var(--r-pill);font:500 12px var(--h);white-space:nowrap;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 20px -10px rgba(0,0,0,.3)}
+.bw .tag.dk{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dots.ad{bottom:3%;left:4%;right:18%}
 .web[style*="gt_web"]{animation-duration:22s}.web[style*="aww_web"]{animation-duration:46s}
 @keyframes web{0%,12%{background-position:50% 0}88%,100%{background-position:50% 100%}}
 
@@ -307,10 +313,11 @@ footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
           </dl>
         </div>
         <div class="pic b">
-          <div class="browser bk" style="right:4%;top:6%;width:64%"><div class="top"><i></i><i></i><i></i><span></span></div><div class="web" style="background-image:url(/img/aww_web.webp)" role="img" aria-label={t.altaww}></div></div>
-          <div class="browser" style="left:4%;bottom:6%;width:68%"><div class="top"><i></i><i></i><i></i><span></span></div>
-            <div class="bscr" id="p3"><div class="trk"><img src="/img/awp_7.webp" alt={t.alt7}><img src="/img/awp_10.webp" alt={t.alt10}><img src="/img/awp_13.webp" alt={t.alt13c}></div><div class="tap"></div></div>
-          </div>
+          <div class="bw bk" style="right:-3%;top:9%;width:62%"><span class="tag"><Fragment set:html={t.tagParent} /></span><div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div><div class="bscr"><img class="shot" src="/img/awp_10.webp" alt={t.alt10}></div></div></div>
+          <div class="bw fr" style="left:4%;bottom:10%;width:78%"><span class="tag dk"><Fragment set:html={t.tagApt} /></span><div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div>
+            <div class="bscr app" id="p3"><div class="trk">{["11","13","23","26","27","29"].map((n, i) => <img src={`/img/awa_${n}.webp`} alt={t.aa[i]}>)}</div><div class="tap"></div></div>
+          </div></div>
+          <div class="dots ad"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
       </article>
 
@@ -396,7 +403,7 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* Prototyp-Player: Tap-Punkt in % des Screens je Schritt, dann nächster Screen */
 const player=(id,taps,ms,on)=>{
-  const el=document.getElementById(id),trk=el.querySelector('.trk'),tap=el.querySelector('.tap'),dots=[...(el.closest('.phone')||el).querySelectorAll('.dots i')],n=trk.children.length;
+  const el=document.getElementById(id),trk=el.querySelector('.trk'),tap=el.querySelector('.tap'),dots=[...(el.closest('.phone')||el.closest('.pic')||el).querySelectorAll('.dots i')],n=trk.children.length;
   let i=0;
   const show=k=>{i=k;trk.style.transform=`translateX(${-k*100}%)`;dots.forEach((x,j)=>x.classList.toggle('on',j===k));on&&on(k)};
   const place=([x,y])=>{if(tap){tap.style.left=x+'%';tap.style.top=y+'%'}};
@@ -405,7 +412,7 @@ const player=(id,taps,ms,on)=>{
   setInterval(()=>{place(taps[i]);setTimeout(()=>{if(tap){tap.classList.remove('hit');void tap.offsetWidth;tap.classList.add('hit')}setTimeout(()=>show((i+1)%n),350)},900)},ms);
 };
 player('p2',[[39,31],[50,54],[50,33],[50,92],[50,87]],2800);
-player('p3',[[67,34],[57,32],[79,73]],3200);
+player('p3',[[60,40],[55,45],[33,45],[40,32],[38,40],[50,48]],2800);
 const fl=[...document.querySelectorAll('#flow span')];
 player('p4',[[0,0],[0,0],[0,0],[0,0]],2800,k=>fl.forEach((s,j)=>s.classList.toggle('on',j===k)));
 }
