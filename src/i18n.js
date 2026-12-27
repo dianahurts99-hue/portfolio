@@ -6,7 +6,7 @@ export const de = {
  "xpp": "Onlineshops, Unternehmenswebsites und Fintech-Produkte: vom Web Design über Freelance für internationale Kunden bis zur alleinigen Design-Verantwortung. Seit 2025 auch Product-Management-Aufgaben und ein AI-first-Workflow mit Claude.",
  "say": "Ich mache komplexe Produkte einfach und <em>vertrauenswürdig</em>.",
  "c1p": "Robo-Advisory-App und Website mit eigenem Designsystem. Im Prototyp: der Einzahlungs-Flow vom Betrag bis zur Bestätigung.",
- "c3p": "Website, Logo und Motion für den B2B-Anbieter von Brokerage und Vermögensverwaltung zum Einbetten.",
+ "c3p": "Website, Logo und Motion für den B2B-Anbieter von Brokerage und Vermögensverwaltung zum Einbetten. Responsiv gestaltet: dieselbe Seite auf Desktop und Smartphone.",
  "projsub": "Jedes Projekt läuft als Prototyp aus echten Screens.",
  "s3": "Website, Branding &amp; Logo, Illustration, Motion",
  "langs": "Ukrainisch und Russisch (Muttersprache) · Englisch B2 · Deutsch B2",
@@ -120,7 +120,10 @@ export const de = {
   "Apartment: Modellportfolio wählen",
   "Apartment: Risikostufe",
   "Apartment: Konto wird eröffnet"
- ]
+ ],
+ "tagDesk": "Desktop",
+ "tagMob": "Mobil",
+ "altgtm": "Ginmon Technology Website auf dem Smartphone"
 };
 
 export const en = {
@@ -130,7 +133,7 @@ export const en = {
  "xpp": "Online shops, corporate websites and fintech products: from web design and freelancing for international clients to sole design ownership. Since 2025 also product management tasks and an AI-first workflow with Claude.",
  "say": "I make complex products simple and <em>trustworthy</em>.",
  "c1p": "Robo-advisor app and website with its own design system. In the prototype: the deposit flow from amount to confirmation.",
- "c3p": "Website, logo and motion for a B2B provider of embeddable brokerage and wealth management.",
+ "c3p": "Website, logo and motion for a B2B provider of embeddable brokerage and wealth management. Designed responsively: the same page on desktop and smartphone.",
  "projsub": "Each project runs as a prototype built from real screens.",
  "s3": "Website, branding &amp; logo, illustration, motion",
  "langs": "Ukrainian and Russian (native) · English B2 · German B2",
@@ -244,5 +247,8 @@ export const en = {
   "Apartment: choose model portfolio",
   "Apartment: risk level",
   "Apartment: account being opened"
- ]
+ ],
+ "tagDesk": "Desktop",
+ "tagMob": "Mobile",
+ "altgtm": "Ginmon Technology website on a smartphone"
 };

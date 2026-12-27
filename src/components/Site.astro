@@ -143,7 +143,9 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
   .pic.b{min-height:0;padding:28px 18px}
   .pic.b .browser{position:relative;inset:auto!important;width:100%!important}
   .pic.b .bk{display:none}
-  .pic.b .bw.fr{position:relative;inset:auto!important;width:100%!important}
+  .pic.b .bw.fr,.pic.b .bw.gd{position:relative;inset:auto!important;width:100%!important}
+  .pic.b .gm{width:30%;right:6%;bottom:22px}
+  .pic.b .bw.gd{margin-bottom:30%}
   .case .pic:not(.b){min-height:500px}
 }
 
@@ -173,6 +175,11 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
 .bw{position:absolute}.bw .browser{position:relative}.bw.fr{z-index:2}
 .bw .tag{position:absolute;z-index:3;left:12px;top:-13px;padding:6px 12px;border-radius:var(--r-pill);font:500 12px var(--h);white-space:nowrap;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 20px -10px rgba(0,0,0,.3)}
 .bw .tag.dk{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gm{position:absolute;right:5%;bottom:8%;width:min(178px,30%);z-index:2}
+.gm .phone{position:relative;display:block;width:100%;border-radius:34px;padding:8px}
+.gm .tag{position:absolute;z-index:3;left:50%;bottom:-13px;translate:-50% 0;padding:6px 12px;border-radius:var(--r-pill);font:500 12px var(--h);white-space:nowrap;background:var(--ink);color:var(--bg)}
+.gms{background:#0a0e1e;padding-top:9%;box-sizing:border-box}
+.web.mob{display:block;height:100%;aspect-ratio:auto;background-color:#0a0e1e;animation-duration:26s}
 .dots.ad{bottom:3%;left:4%;right:18%}
 .web[style*="gt_web"]{animation-duration:22s}.web[style*="aww_web"]{animation-duration:46s}
 @keyframes web{0%,12%{background-position:50% 0}88%,100%{background-position:50% 100%}}
@@ -333,7 +340,8 @@ footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
           </dl>
         </div>
         <div class="pic b">
-          <div class="browser" style="left:6%;top:8%;width:88%"><div class="top"><i></i><i></i><i></i><span></span></div><div class="web tall" style="background-image:url(/img/gt_web.webp)" role="img" aria-label={t.altgt}></div></div>
+          <div class="bw gd" style="left:5%;top:9%;width:66%"><span class="tag"><Fragment set:html={t.tagDesk} /></span><div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div><div class="web tall" style="background-image:url(/img/gt_web.webp)" role="img" aria-label={t.altgt}></div></div></div>
+          <div class="gm fl"><span class="tag dk"><Fragment set:html={t.tagMob} /></span><span class="phone"><span class="scr gms"><span class="web mob" style="background-image:url(/img/gt_mob.webp)" role="img" aria-label={t.altgtm}></span></span></span></div>
         </div>
       </article>
 
