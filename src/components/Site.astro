@@ -178,7 +178,9 @@ nav .lang a[aria-current]{background:var(--ink);color:var(--bg)}
 .gm{position:absolute;right:5%;bottom:8%;width:min(178px,30%);z-index:2}
 .gm .phone{position:relative;display:block;width:100%;border-radius:34px;padding:8px}
 .gm .tag{position:absolute;z-index:3;left:50%;bottom:-13px;translate:-50% 0;padding:6px 12px;border-radius:var(--r-pill);font:500 12px var(--h);white-space:nowrap;background:var(--ink);color:var(--bg)}
-.gms{background:#0a0e1e;padding-top:9%;box-sizing:border-box}
+.gms{background:#0d1020;padding-top:8%;box-sizing:border-box}
+.lv{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#0d1020}
+.lv.m{aspect-ratio:auto;height:100%}
 .vs{position:relative;display:block;overflow:hidden;background:#0a0e1e}
 .vs.mob{height:100%}
 .vs .vi{position:absolute;left:0;top:0;width:100%;display:block;animation:vsc var(--d,22s) ease-in-out infinite alternate}
@@ -268,7 +270,7 @@ footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
       </div>
       <div class="stage" aria-label={t.stage}>
         <i></i><i></i><i></i><i></i>
-        <a class="dev b1 fl" href="#technology"><span class="browser"><span class="top"><i></i><i></i><i></i><span></span></span><span class="vs" style="aspect-ratio:11/8;--s:62.87%;--d:20s"><span class="vi"><img src="/img/gt_web.webp" alt=""><video src="/img/gt_hero.mp4" poster="/img/gt_hero.webp" muted autoplay loop playsinline aria-hidden="true" style="left:59.1%;top:8.58%;width:27.78%;height:27.34%"></video></span></span></span><span class="lbl">Ginmon Technology</span></a>
+        <a class="dev b1 fl" href="#technology"><span class="browser"><span class="top"><i></i><i></i><i></i><span></span></span><video class="lv" src="/img/gt_live_hero.mp4" poster="/img/gt_live_hero.webp" muted autoplay loop playsinline preload="auto" aria-hidden="true"></video></span><span class="lbl">Ginmon Technology</span></a>
         <a class="dev b2 fl d2" href="#apeiron"><span class="browser"><span class="top"><i></i><i></i><i></i><span></span></span><span class="web" style="background-image:url(/img/aww_web.webp)"></span></span><span class="lbl">apeiron Wealth</span></a>
         <a class="dev ph fl d1" href="#ginmon"><span class="phone"><span class="scr"><img class="shot" src="/img/gin_13.webp" alt={t.alt13}></span></span><span class="lbl">Ginmon App</span></a>
       </div>
@@ -345,8 +347,8 @@ footer .fine a{text-decoration:none}footer .fine a:hover{color:var(--mint)}
           </dl>
         </div>
         <div class="pic b">
-          <div class="bw gd" style="left:5%;top:9%;width:66%"><span class="tag"><Fragment set:html={t.tagDesk} /></span><div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div><div class="vs" style="aspect-ratio:11/9;--s:58.22%;--d:22s" role="img" aria-label={t.altgt}><div class="vi"><img src="/img/gt_web.webp" alt=""><video src="/img/gt_hero.mp4" poster="/img/gt_hero.webp" muted autoplay loop playsinline aria-hidden="true" style="left:59.1%;top:8.58%;width:27.78%;height:27.34%"></video></div></div></div></div>
-          <div class="gm fl"><span class="tag dk"><Fragment set:html={t.tagMob} /></span><span class="phone"><span class="scr gms"><span class="vs mob" style="--s:81.18%;--d:30s" role="img" aria-label={t.altgtm}><span class="vi"><img src="/img/gt_mob.webp" alt=""><video src="/img/gt_hero.mp4" poster="/img/gt_hero.webp" muted autoplay loop playsinline aria-hidden="true" style="left:16.67%;top:13.56%;width:66.67%;height:11.69%"></video></span></span></span></span></div>
+          <div class="bw gd" style="left:5%;top:12%;width:74%"><span class="tag"><Fragment set:html={t.tagDesk} /></span><div class="browser"><div class="top"><i></i><i></i><i></i><span></span></div><video class="lv" src="/img/gt_live_desk.mp4" poster="/img/gt_live_desk.webp" muted autoplay loop playsinline preload="metadata" aria-label={t.altgt}></video></div></div>
+          <div class="gm fl"><span class="tag dk"><Fragment set:html={t.tagMob} /></span><span class="phone"><span class="scr gms"><video class="lv m" src="/img/gt_live_mob.mp4" poster="/img/gt_live_mob.webp" muted autoplay loop playsinline preload="metadata" aria-label={t.altgtm}></video></span></span></div>
         </div>
       </article>
 
